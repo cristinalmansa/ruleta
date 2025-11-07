@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ruletas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card" id="topics-card">
+      <h2>Tema</h2>
+      <div class="wheel-wrap">
+        <div class="pointer" aria-hidden="true"></div>
+        <canvas id="topics-wheel" width="640" height="640" aria-label="Ruleta de temas" role="img"></canvas>
+      </div>
+      <div class="controls">
+        <button id="spin-topics">Girar la ruleta</button>
+        <button id="reset-topics" class="secondary">Reiniciar</button>
+      </div>
+      <div class="result" id="topics-result" aria-live="polite"></div>
+      <div class="log" id="topics-log"></div>
+    </section>
+
+    <section class="card" id="names-card">
+      <h2>Nombre</h2>
+      <div class="wheel-wrap">
+        <div class="pointer" aria-hidden="true"></div>
+        <canvas id="names-wheel" width="640" height="640" aria-label="Ruleta de nombres" role="img"></canvas>
+      </div>
+      <div class="controls">
+        <button id="spin-names">Girar la ruleta</button>
+        <button id="reset-names" class="secondary">Reiniciar</button>
+      </div>
+      <div class="result" id="names-result" aria-live="polite"></div>
+      <div class="log" id="names-log"></div>
+    </section>
+  </main>
+
+  <!-- Overlay de ganador -->
+  <div id="winner-overlay" class="overlay" aria-hidden="true">
+    <div class="overlay-content">
+      <span id="winner-text"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
